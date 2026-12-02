@@ -129,7 +129,7 @@ Deno.serve(async (req) => {
       },
       body: JSON.stringify({
         from: 'Zasta Careers <careers@zastagroup.com>',
-        to: ['hr@zastagroup.com', 'hrexecutive@zastagroup.com'],
+        to: ['hr@zastagroup.com'],
         reply_to: email,
         subject: `New CV Submission — ${name}`,
         html,
